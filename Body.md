@@ -4,8 +4,7 @@ Note: You must create the design before you start working on any logics this hel
 Now It's time to work on the game. The first step is to think of the animations you will need for the game and create them.
 ## Create Animations
  - In the src folder create a helper folder and an animation.js file inside.
- - We start adding the animations.
-<br>
+ - We start adding the animations.<br>
 `     export default function animations(scene) {`
         `let config = {`
           `key: "ground",`
