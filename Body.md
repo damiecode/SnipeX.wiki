@@ -120,4 +120,4 @@ Now It's time to work on the game. The first step is to think of the animations 
     `]`
   `};`
   `scene.anims.create(config);`
-`}`
+ `}`
