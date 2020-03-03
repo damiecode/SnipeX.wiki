@@ -6,7 +6,7 @@ Now It's time to work on the game. The first step is to think of the animations 
  - In the src folder create a helper folder and an animation.js file inside.
  - We start adding the animations.
 <br>
-     `export default function animations(scene) {`
+`     export default function animations(scene) {`
         `let config = {`
           `key: "ground",`
           `frames: scene.anims.generateFrameNumbers("ground", {`
