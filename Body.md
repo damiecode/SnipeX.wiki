@@ -62,6 +62,7 @@ I have added a whole lot of code but I'm going to explain them below, just follo
 Next, We add the update function
 
 `function update () {`
+
   `if (gameState.active) {`
     `if (gameState.cursors.left.isDown) {`
       `gameState.player.setVelocityX(-160);`
@@ -70,6 +71,7 @@ Next, We add the update function
     `} else {`
       `gameState.player.setVelocityX(0);`
     `}`
+
     `if (Phaser.Input.Keyboard.JustDown(gameState.cursors.space)) {`
     `}`
   `}`
