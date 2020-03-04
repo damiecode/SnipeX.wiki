@@ -13,7 +13,8 @@ Next, We’re going to use nested for loops to create our rows of enemies. Let�
 - increases yVal by 1 for every iteration.
 
 `for (let yVal = 1; yVal < 4; yVal++) {
-}`
+
+ }`
 
 
 Next,Inside the for loop from the previous step, we’re going to create another for loop to creates the columns of enemies. This loop:
@@ -40,7 +41,9 @@ The first two arguments will provide adequate spacing between the bugs. Save you
 `for (let yVal = 1; yVal < 4; yVal += 1) {`
 
   `for (let xVal = 1; xVal < 9; xVal += 1) {`
+
       `gameState.enemies.create("50 * xVal", "50 * yVal", "bug1");`
+
     `}`
   `}`
 `}`
@@ -55,7 +58,8 @@ We don’t want our bugs to fall down immediately and we’ll get to making the 
 
   `for (let xVal = 1; xVal < 9; xVal += 1) {`
 
-      `gameState.enemies.create("50 * xVal", "50 * yVal", "bug1").setScale(.6).setGravityY(-200);;`
+      `gameState.enemies.create("50 * xVal", "50 * yVal", "bug1").setScale(.6).setGravityY(-200);`
+
     `}`
   `}`
 `}`
