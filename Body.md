@@ -9,12 +9,19 @@ Next thing is to set up the game scene.
 `const preload = () => {`
 
   `this.load.image('bug1', '../../assets/images/bug_1.png');`
+
   `this.load.image('bug1', '../../assets/images/bug_2.png');`
+
   `this.load.image('bug1', '../../assets/images/bug_3.png');`
+
   `this.load.image('bug1', '../../assets/images/platform.png');`
+
   `this.load.image('bug1', '../../assets/images/dude.png');`
+
   `this.load.image('bug1', '../../assets/images/bugPellet.png');`
+
   `this.load.image('bug1', '../../assets/images/bugRepellent.png');`
+
   `this.load.image('bug1', '../../assets/images/corona_up.png');`
 `};`
 
