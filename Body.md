@@ -64,6 +64,7 @@ Next, We add the update function
 `function update () {`
 
   `if (gameState.active) {`
+
     `if (gameState.cursors.left.isDown) {`
       `gameState.player.setVelocityX(-160);`
     `} else if (gameState.cursors.right.isDown) {`
@@ -75,6 +76,7 @@ Next, We add the update function
     `if (Phaser.Input.Keyboard.JustDown(gameState.cursors.space)) {`
     `}`
   `}`
+
 `};`
 
 This explains the content of the update function
