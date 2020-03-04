@@ -76,7 +76,6 @@ Next, We add the update function
     `if (Phaser.Input.Keyboard.JustDown(gameState.cursors.space)) {`
     `}`
   `}`
-
 `};`
 
 This explains the content of the update function
