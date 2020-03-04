@@ -30,12 +30,14 @@ Next thing is to set up the game scene.
   `const gameState = {};`
 
 `const create = () => {`
+
 	`gameState.active = true;`
 	`this.input.on('pointerup', () => {`
 		`if (gameState.active === false) {`
 			`this.scene.restart();`
 		`}`
 	`})`
+
 	`const platforms = this.physics.add.staticGroup();`
 	`platforms.create(225, 490, 'platform').setScale(1, .3).refreshBody();`
 
@@ -51,8 +53,8 @@ Next thing is to set up the game scene.
 `}`
 
 I have added a whole lot of code but I'm going to explain them below, just follow.
-- On the first line When gameState.active is true, the game is being played and not over. When gameState.active is false, then it's game over.
-- When gameState.active is false, the game will listen for a pointerup event and restart when the event happens
+- On the first line When `gameState.active` is true, the game is being played and not over. When `gameState.active` is false, then it's game over.
+- When `gameState.active` is false, the game will listen for a `pointerup` event and restart when the event happens
 - Create static platforms
 - This displays the initial number of bugs, this value is initially hardcoded as 24 
 - this uses the physics plugin to create dude, our player in the game.
